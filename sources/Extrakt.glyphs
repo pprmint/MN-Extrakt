@@ -1,6 +1,9 @@
 {
 .appVersion = "4108";
 .formatVersion = 4;
+DisplayStrings = (
+"÷",
+);
 axes = (
 {
 name = "Thin Stroke";
@@ -16111,7 +16114,7 @@ unicode = 215;
 },
 {
 glyphname = divide;
-lastChange = "2026-11-28 16:11:59 +0000";
+lastChange = "2026-11-30 15:16:36 +0000";
 layers = (
 {
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
@@ -16144,7 +16147,7 @@ nodes = (
 );
 },
 );
-width = 400;
+width = 375;
 },
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
@@ -19439,7 +19442,7 @@ value = "Thin bars";
 },
 {
 axesValues = (
-0,
+75,
 );
 customParameters = (
 {
@@ -19457,8 +19460,18 @@ value = (
 "Atilde.ss01=Atilde",
 );
 },
+{
+name = "Axis Location";
+value = (
+{
+Axis = "Thin Stroke";
+Location = 0;
+},
+);
+},
 );
 id = "F1FB9554-9B5B-48E3-97A6-E82129F8BC88";
+isBold = 1;
 properties = (
 {
 key = styleNames;
@@ -19550,7 +19563,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "MN Extrakt V0.006";
+value = "MN Extrakt V0.007";
 },
 );
 },
@@ -19594,5 +19607,5 @@ previewRemoveOverlap = :false;
 };
 unitsPerEm = 1000;
 versionMajor = 0;
-versionMinor = 6;
+versionMinor = 7;
 }
