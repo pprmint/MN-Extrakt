@@ -131,16 +131,16 @@ Z
 Zacute
 Zcaron
 Zdotaccent
-A.ss01
-Aacute.ss01
-Abreve.ss01
-Acircumflex.ss01
-Adieresis.ss01
-Agrave.ss01
-Amacron.ss01
-Aogonek.ss01
-Aring.ss01
-Atilde.ss01
+A.cv01
+Aacute.cv01
+Abreve.cv01
+Acircumflex.cv01
+Adieresis.cv01
+Agrave.cv01
+Amacron.cv01
+Aogonek.cv01
+Aring.cv01
+Atilde.cv01
 ";
 name = Uppercase;
 },
@@ -173,6 +173,7 @@ feature tnum;
 feature case;
 feature ss01;
 feature cv01;
+feature cv02;
 ";
 tag = aalt;
 },
@@ -274,32 +275,26 @@ sub macroncomb by macroncomb.case;
 tag = case;
 },
 {
-automatic = 1;
-code = "sub A by A.ss01;
-sub Aacute by Aacute.ss01;
-sub Abreve by Abreve.ss01;
-sub Acircumflex by Acircumflex.ss01;
-sub Adieresis by Adieresis.ss01;
-sub Agrave by Agrave.ss01;
-sub Amacron by Amacron.ss01;
-sub Aogonek by Aogonek.ss01;
-sub Aring by Aring.ss01;
-sub Atilde by Atilde.ss01;
-";
-labels = (
-{
-language = dflt;
-value = ALICE;
-},
-);
-tag = ss01;
-},
-{
-automatic = 1;
-code = "sub percent by percent.cv01;
-sub perthousand by perthousand.cv01;
+code = "cvParameters { FeatUILabelNameID { name \"Alice\"; }; };
+sub A by A.cv01;
+sub Aacute by Aacute.cv01;
+sub Abreve by Abreve.cv01;
+sub Acircumflex by Acircumflex.cv01;
+sub Adieresis by Adieresis.cv01;
+sub Agrave by Agrave.cv01;
+sub Amacron by Amacron.cv01;
+sub Aogonek by Aogonek.cv01;
+sub Aring by Aring.cv01;
+sub Atilde by Atilde.cv01;
 ";
 tag = cv01;
+},
+{
+code = "cvParameters { FeatUILabelNameID { name \"Alternative percent design\"; }; };
+sub percent by percent.cv02;
+sub perthousand by perthousand.cv02;
+";
+tag = cv02;
 },
 );
 fontMaster = (
@@ -5721,10 +5716,10 @@ width = 300;
 unicode = 379;
 },
 {
-glyphname = A.ss01;
+glyphname = A.cv01;
 kernLeft = A;
 kernRight = A;
-lastChange = "2026-10-12 20:40:57 +0000";
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 anchors = (
@@ -5800,14 +5795,14 @@ width = 296;
 metricRight = "=|";
 },
 {
-glyphname = Aacute.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Aacute.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (123,0);
@@ -5820,7 +5815,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (123,0);
@@ -5832,14 +5827,14 @@ width = 296;
 );
 },
 {
-glyphname = Abreve.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Abreve.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5852,7 +5847,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5864,14 +5859,14 @@ width = 296;
 );
 },
 {
-glyphname = Acircumflex.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Acircumflex.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (48,0);
@@ -5884,7 +5879,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (48,0);
@@ -5896,14 +5891,14 @@ width = 296;
 );
 },
 {
-glyphname = Adieresis.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Adieresis.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5916,7 +5911,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5928,14 +5923,14 @@ width = 296;
 );
 },
 {
-glyphname = Agrave.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Agrave.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (73,0);
@@ -5948,7 +5943,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (73,0);
@@ -5960,14 +5955,14 @@ width = 296;
 );
 },
 {
-glyphname = Amacron.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Amacron.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5980,7 +5975,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -5992,14 +5987,14 @@ width = 296;
 );
 },
 {
-glyphname = Aogonek.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Aogonek.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (186,0);
@@ -6012,7 +6007,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (186,0);
@@ -6024,14 +6019,14 @@ width = 296;
 );
 },
 {
-glyphname = Aring.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Aring.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (73,0);
@@ -6044,7 +6039,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (73,0);
@@ -6056,14 +6051,14 @@ width = 296;
 );
 },
 {
-glyphname = Atilde.ss01;
-lastChange = "2026-10-12 20:40:57 +0000";
+glyphname = Atilde.cv01;
+lastChange = "2026-11-30 22:05:48 +0000";
 layers = (
 {
 layerId = "2B443431-0149-46CA-B24F-3FAEEA2571E2";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -6076,7 +6071,7 @@ width = 296;
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
 shapes = (
 {
-ref = A.ss01;
+ref = A.cv01;
 },
 {
 pos = (23,0);
@@ -16940,8 +16935,8 @@ metricRight = "=|";
 unicode = 8240;
 },
 {
-glyphname = percent.cv01;
-lastChange = "2026-11-28 18:11:04 +0000";
+glyphname = percent.cv02;
+lastChange = "2026-11-30 22:06:05 +0000";
 layers = (
 {
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
@@ -17091,8 +17086,8 @@ width = 600;
 metricRight = "=|";
 },
 {
-glyphname = perthousand.cv01;
-lastChange = "2026-11-28 18:11:14 +0000";
+glyphname = perthousand.cv02;
+lastChange = "2026-11-30 22:06:02 +0000";
 layers = (
 {
 layerId = "29E4DD61-F0E0-40F9-AC5E-E84631B077D9";
@@ -19448,16 +19443,16 @@ customParameters = (
 {
 name = "Rename Glyphs";
 value = (
-"A.ss01=A",
-"Aacute.ss01=Aacute",
-"Abreve.ss01=Abreve",
-"Acircumflex.ss01=Acircumflex",
-"Adieresis.ss01=Adieresis",
-"Agrave.ss01=Agrave",
-"Amacron.ss01=Amacron",
-"Aogonek.ss01=Aogonek",
-"Aring.ss01=Aring",
-"Atilde.ss01=Atilde",
+"A.cv01=A",
+"Aacute.cv01=Aacute",
+"Abreve.cv01=Abreve",
+"Acircumflex.cv01=Acircumflex",
+"Adieresis.cv01=Adieresis",
+"Agrave.cv01=Agrave",
+"Amacron.cv01=Amacron",
+"Aogonek.cv01=Aogonek",
+"Aring.cv01=Aring",
+"Atilde.cv01=Atilde",
 );
 },
 {
@@ -19563,7 +19558,7 @@ key = familyNames;
 values = (
 {
 language = dflt;
-value = "MN Extrakt V0.007";
+value = "MN Extrakt V0.008";
 },
 );
 },
@@ -19607,5 +19602,5 @@ previewRemoveOverlap = :false;
 };
 unitsPerEm = 1000;
 versionMajor = 0;
-versionMinor = 7;
+versionMinor = 8;
 }
